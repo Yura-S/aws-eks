@@ -2,15 +2,6 @@ name: Terraform Monitoring Destroy
 
 on:
   workflow_dispatch:
-    inputs:
-      confirm_destroy:
-        description: 'Are you sure you want to destroy monitoring infrastructure?'
-        required: true
-        type: choice
-        options:
-          - 'no'
-          - 'yes'
-        default: 'no'
 
 permissions:
   contents: read
@@ -27,7 +18,6 @@ jobs:
   terraform-destroy:
     name: Terraform Monitoring Destroy
     runs-on: ubuntu-latest
-    if: inputs.confirm_destroy == 'yes'
 
     steps:
       - name: Checkout repository
