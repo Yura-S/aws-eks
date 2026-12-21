@@ -30,7 +30,7 @@ jobs:
       - name: Setup Terraform
         uses: hashicorp/setup-terraform@v3
         with:
-          terraform_version: 1.17.3
+          terraform_version: 1.9.6
 
       - name: Terraform Init
         run: terraform init
