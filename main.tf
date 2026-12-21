@@ -80,6 +80,7 @@ module "eks" {
 
     vpc-cni = {
       most_recent = true
+      before_compute = true
     }
   }
 
@@ -94,8 +95,7 @@ module "eks" {
       capacity_type = "SPOT"
 
       instance_types = [
-        "t3.medium",
-        "t3a.medium"
+        "t3.small"
       ]
 
       subnet_ids = module.vpc.private_subnets
