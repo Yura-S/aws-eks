@@ -1,5 +1,5 @@
 
-name: Terraform EKS
+name: Terraform Plan
 
 on:
   pull_request:
