@@ -2,15 +2,6 @@ name: Destroy Application
 
 on:
   workflow_dispatch:
-    inputs:
-      confirm_destroy:
-        description: "Confirm application destruction"
-        required: true
-        type: choice
-        options:
-          - "no"
-          - "yes"
-        default: "no"
 
 permissions:
   contents: read
@@ -23,7 +14,6 @@ jobs:
   destroy:
     name: Terraform Destroy - Application
     runs-on: ubuntu-latest
-    if: inputs.confirm_destroy == 'yes'
 
     defaults:
       run:
