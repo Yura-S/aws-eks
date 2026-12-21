@@ -30,5 +30,37 @@ datasources:
         isDefault: true
         editable: true
 
+# Dashboard provisioning
+dashboardProviders:
+  dashboardproviders.yaml:
+    apiVersion: 1
+    providers:
+      - name: default
+        orgId: 1
+        folder: ""
+        type: file
+        disableDeletion: false
+        editable: true
+        options:
+          path: /var/lib/grafana/dashboards/default
+
+# Import dashboards from Grafana.com
+dashboards:
+  default:
+    node-exporter:
+      gnetId: 1860
+      revision: 37
+      datasource: Prometheus
+
+    kubernetes-global:
+      gnetId: 15757
+      revision: 1
+      datasource: Prometheus
+
+    kubernetes-pods:
+      gnetId: 15760
+      revision: 1
+      datasource: Prometheus
+
 readinessProbe: null
 livenessProbe: null
