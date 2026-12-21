@@ -2,7 +2,6 @@
 replicas: 1
 
 adminUser: admin
-adminPassword: "CHANGE_THIS_PASSWORD"
 
 persistence:
   enabled: false
