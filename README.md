@@ -79,7 +79,7 @@ To retrieve the password, run:
 
 ```bash
 kubectl get secret grafana -n monitoring \
-  -o jsonpath="{.data.admin-password}" | base64 --decode
+  -o jsonpath="{.data.admin-password}" | base64 -d
 ```
 
 The password is Base64-encoded in the Kubernetes Secret and must be decoded to obtain the actual password.
