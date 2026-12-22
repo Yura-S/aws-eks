@@ -63,3 +63,18 @@ dashboards:
 
 readinessProbe: null
 livenessProbe: null
+
+ingress:
+  enabled: true
+  ingressClassName: alb
+  annotations:
+    alb.ingress.kubernetes.io/group.name: dev
+    alb.ingress.kubernetes.io/group.order: "10"
+    alb.ingress.kubernetes.io/target-type: ip
+  hosts:
+    - grafana.yuradasmeta.site
+
+grafana.ini:
+  server:
+    domain: grafana.yuradasmeta.site
+    root_url: https://grafana.yuradasmeta.site
