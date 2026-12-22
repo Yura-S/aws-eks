@@ -67,7 +67,7 @@ livenessProbe: null
 ingress:
   enabled: true
   ingressClassName: alb
-    annotations:
+  annotations:
     alb.ingress.kubernetes.io/group.name: dev
     alb.ingress.kubernetes.io/group.order: "10"
     alb.ingress.kubernetes.io/scheme: internet-facing
