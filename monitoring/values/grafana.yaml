@@ -67,10 +67,14 @@ livenessProbe: null
 ingress:
   enabled: true
   ingressClassName: alb
-  annotations:
+    annotations:
     alb.ingress.kubernetes.io/group.name: dev
     alb.ingress.kubernetes.io/group.order: "10"
+    alb.ingress.kubernetes.io/scheme: internet-facing
     alb.ingress.kubernetes.io/target-type: ip
+    alb.ingress.kubernetes.io/listen-ports: '[{"HTTP":80},{"HTTPS":443}]'
+    alb.ingress.kubernetes.io/ssl-redirect: "443"
+    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:us-east-1:286969502186:certificate/58e6af60-b4e5-481d-8de2-ecbf09663bd3
   hosts:
     - grafana.yuradasmeta.site
 
