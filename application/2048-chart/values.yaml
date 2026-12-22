@@ -13,3 +13,4 @@ service:
 ingress:
   enabled: true
   host: yuradasmeta.site
+  certificateArn: arn:aws:acm:us-east-1:286969502186:certificate/58e6af60-b4e5-481d-8de2-ecbf09663bd3
